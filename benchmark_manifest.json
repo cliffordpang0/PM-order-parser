@@ -1,0 +1,10 @@
+{
+  "frozen_at": "2026-11-29T14:32:30.408419+00:00",
+  "hashes": {
+    "POLICY.md": "41e8f1ec9747c7f0c165e0b1e90f350df292db70934d73f74f25702957c2400a",
+    "schema.json": "37f734fb2c54b0fca367e199cd99f98cb8bb19b4e9d366b636ceeca6eba9c23c",
+    "data/inputs.json": "8bb8e79bd80cbfff585482e94f50f01ac336e324c6196b6a247ac230850afd05",
+    "data/gold.json": "4baa241e3bc2d593c9bf94a21d911c5f0fe8970f90427631312b266439b2cd89",
+    "data/splits.json": "34436265870033e4d5aa999ca2e95a988236baaf68558afe952cf3e39bd31076"
+  }
+}

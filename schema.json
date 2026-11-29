@@ -1,0 +1,305 @@
+{
+  "$defs": {
+    "Order": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "enum": [
+            "NEW",
+            "AMEND",
+            "CANCEL"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "order_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Order Id"
+        },
+        "instrument": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Instrument"
+        },
+        "side": {
+          "anyOf": [
+            {
+              "enum": [
+                "BUY",
+                "SELL",
+                "SELL_SHORT",
+                "BUY_TO_COVER"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Side"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity"
+        },
+        "quantity_unit": {
+          "anyOf": [
+            {
+              "enum": [
+                "SHARES",
+                "LOTS",
+                "NOTIONAL"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity Unit"
+        },
+        "order_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "MARKET",
+                "LIMIT"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Order Type"
+        },
+        "limit_price": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Limit Price"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "enum": [
+                "HKD",
+                "JPY",
+                "USD",
+                "SGD",
+                "AUD",
+                "NZD",
+                "TWD",
+                "KRW",
+                "INR",
+                "CNY",
+                "IDR",
+                "MYR",
+                "PHP",
+                "THB",
+                "VND",
+                "PKR",
+                "BDT",
+                "LKR"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Currency"
+        },
+        "notional": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Notional"
+        },
+        "algorithm": {
+          "anyOf": [
+            {
+              "enum": [
+                "VWAP",
+                "TWAP",
+                "POV"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Algorithm"
+        },
+        "participation_cap": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "maximum": 1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Participation Cap"
+        },
+        "time_in_force": {
+          "anyOf": [
+            {
+              "enum": [
+                "DAY",
+                "IOC",
+                "FOK"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Time In Force"
+        },
+        "benchmark": {
+          "anyOf": [
+            {
+              "const": "CLOSE",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Benchmark"
+        },
+        "quantity_semantics": {
+          "anyOf": [
+            {
+              "enum": [
+                "TOTAL",
+                "ADDITIONAL",
+                "REMAINING"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity Semantics"
+        },
+        "clear_fields": {
+          "items": {
+            "enum": [
+              "limit_price",
+              "algorithm",
+              "participation_cap",
+              "time_in_force",
+              "benchmark"
+            ],
+            "type": "string"
+          },
+          "title": "Clear Fields",
+          "type": "array"
+        }
+      },
+      "required": [
+        "action",
+        "order_id",
+        "instrument",
+        "side",
+        "quantity",
+        "quantity_unit",
+        "order_type",
+        "limit_price",
+        "currency",
+        "notional",
+        "algorithm",
+        "participation_cap",
+        "time_in_force",
+        "benchmark",
+        "quantity_semantics",
+        "clear_fields"
+      ],
+      "title": "Order",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "enum": [
+        "PARSED",
+        "NEEDS_CLARIFICATION",
+        "NO_ACTION"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "orders": {
+      "items": {
+        "$ref": "#/$defs/Order"
+      },
+      "title": "Orders",
+      "type": "array"
+    },
+    "issues": {
+      "items": {
+        "enum": [
+          "AMBIGUOUS_INSTRUMENT",
+          "AMBIGUOUS_QUANTITY",
+          "AMBIGUOUS_CURRENCY",
+          "MISSING_QUANTITY",
+          "MISSING_SIDE",
+          "MISSING_ORDER_CONTEXT",
+          "CONFLICTING_INSTRUCTION",
+          "INVALID_VALUE",
+          "UNSUPPORTED_INSTRUCTION",
+          "UNTRUSTED_CONTENT"
+        ],
+        "type": "string"
+      },
+      "title": "Issues",
+      "type": "array"
+    }
+  },
+  "required": [
+    "status",
+    "orders",
+    "issues"
+  ],
+  "title": "ParsedInstruction",
+  "type": "object"
+}
