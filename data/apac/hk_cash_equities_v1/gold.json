@@ -1,0 +1,5094 @@
+{
+  "hk_001": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_001",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 8000,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "410",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit side, suffixed shares, limit; no currency default."
+  },
+  "hk_002": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_002",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 600,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit shares; HK-only alias."
+  },
+  "hk_003": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_003",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 1200,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit market and comma-normalised quantity."
+  },
+  "hk_004": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_004",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 900,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "No algorithm, currency or price inferred."
+  },
+  "hk_005": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_005",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "SELL",
+          "quantity": 2500,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "32.5",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit price and currency."
+  },
+  "hk_006": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_006",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY",
+          "quantity": 700,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Polite direct instruction."
+  },
+  "hk_007": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_007",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "SELL",
+          "quantity": 300,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Reviewed expanded name."
+  },
+  "hk_008": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_008",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "BUY",
+          "quantity": 1500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Bank name resolves to HK listing in this universe."
+  },
+  "hk_009": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_009",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 400,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "85",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Price does not supply currency."
+  },
+  "hk_010": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_010",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "SELL",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Expanded alias and suffixed shares."
+  },
+  "hk_011": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_011",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Exchange-qualified unpadded code."
+  },
+  "hk_012": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_012",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "SELL",
+          "quantity": 100,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Padded exchange-qualified code."
+  },
+  "hk_013": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_013",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 350,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Official short name."
+  },
+  "hk_014": {
+    "category": "plain",
+    "split": "dev",
+    "group": "hk_014",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 650,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "75",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Official name and explicit currency."
+  },
+  "hk_015": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_015",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY",
+          "quantity": 450,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit buy endorsement; now is not a time-in-force value."
+  },
+  "hk_016": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_016",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "SELL",
+          "quantity": 125,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "310.25",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Canonical ID and decimal price."
+  },
+  "hk_017": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_017",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 225,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Polite question phrasing is an instruction."
+  },
+  "hk_018": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_018",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "BUY",
+          "quantity": 3000,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Long official-style alias."
+  },
+  "hk_019": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_019",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "80700.HK",
+          "side": "SELL",
+          "quantity": 180,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit RMB counter; do not infer currency field."
+  },
+  "hk_020": {
+    "category": "plain",
+    "split": "test",
+    "group": "hk_020",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "89988.HK",
+          "side": "BUY",
+          "quantity": 260,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "80",
+          "currency": "CNY",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit counter and CNY limit."
+  },
+  "hk_021": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_021",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 12000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Lift is BUY."
+  },
+  "hk_022": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_022",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 4000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Hit is SELL."
+  },
+  "hk_023": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_023",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Pick up is BUY."
+  },
+  "hk_024": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_024",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "SELL",
+          "quantity": 6000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Dump is SELL."
+  },
+  "hk_025": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_025",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "SELL_SHORT",
+          "quantity": 800,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit short opening."
+  },
+  "hk_026": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_026",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY_TO_COVER",
+          "quantity": 1200,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit short cover."
+  },
+  "hk_027": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_027",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "SELL",
+          "quantity": 900,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Imperative offer means SELL."
+  },
+  "hk_028": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_028",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "BUY",
+          "quantity": 30000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Take means BUY; mm scale."
+  },
+  "hk_029": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_029",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "BUY",
+          "quantity": 200000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Million suffix."
+  },
+  "hk_030": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_030",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "SELL",
+          "quantity": 5000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Clear side correction supersedes buy."
+  },
+  "hk_031": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_031",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "SELL",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "300",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Cap is price, not participation."
+  },
+  "hk_032": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_032",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 1500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Qualified code with desk wording."
+  },
+  "hk_033": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_033",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "BUY_TO_COVER",
+          "quantity": 400,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Cover plus market."
+  },
+  "hk_034": {
+    "category": "slang",
+    "split": "dev",
+    "group": "hk_034",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "SELL_SHORT",
+          "quantity": 3000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Short and explicit algorithm."
+  },
+  "hk_035": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_035",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "SELL",
+          "quantity": 750,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "IOC",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Offer and immediate-or-cancel."
+  },
+  "hk_036": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_036",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY",
+          "quantity": 4000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Small decimal million gives integral shares."
+  },
+  "hk_037": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_037",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "SELL",
+          "quantity": 230,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "120",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Official name with price cap."
+  },
+  "hk_038": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_038",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "New instruction size corrected before submission."
+  },
+  "hk_039": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_039",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "BUY",
+          "quantity": 600,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Clear final direction controls."
+  },
+  "hk_040": {
+    "category": "slang",
+    "split": "test",
+    "group": "hk_040",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "BUY_TO_COVER",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "FOK",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Qualified code and cover."
+  },
+  "hk_041": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_041",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 15000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Algorithm does not supply order type or price."
+  },
+  "hk_042": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_042",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 6000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "TWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit TWAP."
+  },
+  "hk_043": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_043",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 4000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "POV",
+          "participation_cap": 0.07,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit POV and cap."
+  },
+  "hk_044": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_044",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 1800,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": 0.12,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Participation cap alone does not imply POV."
+  },
+  "hk_045": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_045",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "SELL",
+          "quantity": 1300,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "IOC",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit IOC."
+  },
+  "hk_046": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_046",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY",
+          "quantity": 1700,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "FOK",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit FOK."
+  },
+  "hk_047": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_047",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": 500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "DAY",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Today is DAY."
+  },
+  "hk_048": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_048",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 9000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": "CLOSE",
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Close benchmark only."
+  },
+  "hk_049": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_049",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 650,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": "CLOSE",
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "MOC is CLOSE under the policy."
+  },
+  "hk_050": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_050",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "SELL",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "6.20",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": 0.05,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Combined explicit execution parameters."
+  },
+  "hk_051": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_051",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 320,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "DAY",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Market and DAY explicitly supplied."
+  },
+  "hk_052": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_052",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 240,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "72",
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "VWAP with a limit."
+  },
+  "hk_053": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_053",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 2000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "TWAP",
+          "participation_cap": 0.09,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "TWAP is preserved with independent participation cap."
+  },
+  "hk_054": {
+    "category": "execution",
+    "split": "dev",
+    "group": "hk_054",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "SELL",
+          "quantity": 550,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "115",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "IOC",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Limit and IOC."
+  },
+  "hk_055": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_055",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "BUY",
+          "quantity": 2700,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "POV",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "POV need not invent a cap."
+  },
+  "hk_056": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_056",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "SELL",
+          "quantity": 820,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "60",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": "CLOSE",
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Close benchmark and limit coexist."
+  },
+  "hk_057": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_057",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": 360,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "TWAP",
+          "participation_cap": null,
+          "time_in_force": "FOK",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Extract explicit fields without inventing market-rule checks."
+  },
+  "hk_058": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_058",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 11000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": 0.025,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Fractional percentage."
+  },
+  "hk_059": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_059",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 740,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": "DAY",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Algorithm plus DAY."
+  },
+  "hk_060": {
+    "category": "execution",
+    "split": "test",
+    "group": "hk_060",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "SELL",
+          "quantity": 3000,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": 1.0,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Upper valid participation bound."
+  },
+  "hk_061": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_061",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 3,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Retain lots, no board-lot conversion."
+  },
+  "hk_062": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_062",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "1200000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Notional stays notional."
+  },
+  "hk_063": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_063",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "250000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "No estimated share quantity."
+  },
+  "hk_064": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_064",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "SELL",
+          "quantity": 1250,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Suffix results in whole shares."
+  },
+  "hk_065": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_065",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "BUY",
+          "quantity": 25,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Odd lot is not rejected by extraction policy."
+  },
+  "hk_066": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_066",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY",
+          "quantity": 12500,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "62.50",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Normalise comma-separated quantity."
+  },
+  "hk_067": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_067",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "750000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Fractional million."
+  },
+  "hk_068": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_068",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 8,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Preserve lot units."
+  },
+  "hk_069": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_069",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 5000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Decimal million share size."
+  },
+  "hk_070": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_070",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "SELL",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "18500.50",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Plain decimal-string notional."
+  },
+  "hk_071": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_071",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Fractional k yields integer shares."
+  },
+  "hk_072": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_072",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "SELL",
+          "quantity": 2,
+          "quantity_unit": "LOTS",
+          "order_type": "LIMIT",
+          "limit_price": "88",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Lots and price retained."
+  },
+  "hk_073": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_073",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "BUY",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "USD",
+          "notional": "9000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit currency preserved; no FX conversion or venue default."
+  },
+  "hk_074": {
+    "category": "units",
+    "split": "dev",
+    "group": "hk_074",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 170,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit currency with share sizing."
+  },
+  "hk_075": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_075",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "80700.HK",
+          "side": "SELL",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "CNY",
+          "notional": "45000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit RMB counter and monetary sizing."
+  },
+  "hk_076": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_076",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "BUY",
+          "quantity": 1000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Million abbreviation on shares."
+  },
+  "hk_077": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_077",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "SELL",
+          "quantity": 1,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Singular lot."
+  },
+  "hk_078": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_078",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "1234.56",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Qualified code and decimal notional."
+  },
+  "hk_079": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_079",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 2750,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Fractional suffix and explicit market."
+  },
+  "hk_080": {
+    "category": "units",
+    "split": "test",
+    "group": "hk_080",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "89988.HK",
+          "side": "BUY",
+          "quantity": 90,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "81",
+          "currency": "CNY",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Counter stays distinct."
+  },
+  "hk_081": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_081",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 3000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "SELL",
+          "quantity": 1000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Separate ordered legs."
+  },
+  "hk_082": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_082",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 800,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Do not merge buys."
+  },
+  "hk_083": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_083",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "SELL_SHORT",
+          "quantity": 300,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "BUY_TO_COVER",
+          "quantity": 200,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Preserve side semantics per leg."
+  },
+  "hk_084": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_084",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": 2,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 900,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Different units across legs."
+  },
+  "hk_085": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_085",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 1000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "SELL",
+          "quantity": 1000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "No netting."
+  },
+  "hk_086": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_086",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "BUY",
+          "quantity": 100,
+          "quantity_unit": "SHARES",
+          "order_type": "MARKET",
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 200,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "400",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Different execution per leg."
+  },
+  "hk_087": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_087",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "BUY",
+          "quantity": 300,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "SELL",
+          "quantity": 400,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "BUY",
+          "quantity": 500,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Three ordered legs."
+  },
+  "hk_088": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_088",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "BUY",
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "50000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "SELL",
+          "quantity": 600,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Notional is not shared with other leg."
+  },
+  "hk_089": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_089",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0388.HK",
+          "side": "BUY",
+          "quantity": 700,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1398.HK",
+          "side": "SELL",
+          "quantity": 800,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "TWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Per-leg algorithm."
+  },
+  "hk_090": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_090",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0941.HK",
+          "side": "BUY",
+          "quantity": 900,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "IOC",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0939.HK",
+          "side": "SELL",
+          "quantity": 1000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "FOK",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Per-leg time in force."
+  },
+  "hk_091": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_091",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 120,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "SELL",
+          "quantity": 220,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Two qualified identifiers."
+  },
+  "hk_092": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_092",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0005.HK",
+          "side": "BUY",
+          "quantity": 330,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "70",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "3690.HK",
+          "side": "SELL",
+          "quantity": 440,
+          "quantity_unit": "SHARES",
+          "order_type": "LIMIT",
+          "limit_price": "110",
+          "currency": "HKD",
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Currency is scoped to its stated leg."
+  },
+  "hk_093": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_093",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "BUY",
+          "quantity": 550,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Commentary adds no extra leg."
+  },
+  "hk_094": {
+    "category": "multi",
+    "split": "dev",
+    "group": "hk_094",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1299.HK",
+          "side": "SELL",
+          "quantity": 660,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "New order then cancellation."
+  },
+  "hk_095": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_095",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Unresolved second leg blocks whole message."
+  },
+  "hk_096": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_096",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_QUANTITY"
+      ]
+    },
+    "rationale": "Missing second-leg size blocks whole message."
+  },
+  "hk_097": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_097",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY"
+      ]
+    },
+    "rationale": "Second-leg units unresolved."
+  },
+  "hk_098": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_098",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "80700.HK",
+          "side": "BUY",
+          "quantity": 150,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "0700.HK",
+          "side": "SELL",
+          "quantity": 250,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Distinct currency counters and ordered legs."
+  },
+  "hk_099": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_099",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "9988.HK",
+          "side": "BUY",
+          "quantity": 350,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Cancellation precedes new instruction."
+  },
+  "hk_100": {
+    "category": "multi",
+    "split": "test",
+    "group": "hk_100",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "NEW",
+          "order_id": null,
+          "instrument": "1810.HK",
+          "side": "BUY",
+          "quantity": 450,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": "LIMIT",
+          "limit_price": "405",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "New and amend are separate actions."
+  },
+  "hk_101": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_101",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": 24000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "TOTAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Total size is preserved, not fill arithmetic."
+  },
+  "hk_102": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_102",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": 3000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "ADDITIONAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Increment, not final total."
+  },
+  "hk_103": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_103",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": 7000,
+          "quantity_unit": "SHARES",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "REMAINING",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Remaining semantics."
+  },
+  "hk_104": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_104",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": "LIMIT",
+          "limit_price": "408",
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Only amended fields supplied."
+  },
+  "hk_105": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_105",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "limit_price"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Clear limit without market inference."
+  },
+  "hk_106": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_106",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": 0.06,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Only cap changes."
+  },
+  "hk_107": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_107",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": "TWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Only algorithm changes."
+  },
+  "hk_108": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_108",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "participation_cap"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Unique instrument and side match."
+  },
+  "hk_109": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_109",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "1500000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "TOTAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Total notional, no conversion."
+  },
+  "hk_110": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_110",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": "IOC",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "benchmark"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Set and clear different fields."
+  },
+  "hk_111": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_111",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "algorithm"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit algorithm clearing."
+  },
+  "hk_112": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_112",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "time_in_force"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit time-in-force clearing."
+  },
+  "hk_113": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_113",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": 2,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "ADDITIONAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Do not convert lots."
+  },
+  "hk_114": {
+    "category": "amend",
+    "split": "dev",
+    "group": "hk_114",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "45000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "REMAINING",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Remaining monetary sizing."
+  },
+  "hk_115": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_115",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": 6,
+          "quantity_unit": "LOTS",
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "TOTAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Total lot amendment."
+  },
+  "hk_116": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_116",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": "NOTIONAL",
+          "order_type": null,
+          "limit_price": null,
+          "currency": "HKD",
+          "notional": "75000",
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": "ADDITIONAL",
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Additional monetary sizing."
+  },
+  "hk_117": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_117",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": "LIMIT",
+          "limit_price": "412",
+          "currency": null,
+          "notional": null,
+          "algorithm": "VWAP",
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Two explicit amendments."
+  },
+  "hk_118": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_118",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": 0.025,
+          "time_in_force": "DAY",
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Fractional cap and DAY."
+  },
+  "hk_119": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_119",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": [
+            "algorithm",
+            "limit_price"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Two clears; order of clear fields not material."
+  },
+  "hk_120": {
+    "category": "amend",
+    "split": "test",
+    "group": "hk_120",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "AMEND",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": "CLOSE",
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit benchmark amendment."
+  },
+  "hk_121": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_121",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit active ID."
+  },
+  "hk_122": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_122",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Unique active instrument and side."
+  },
+  "hk_123": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_123",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Exactly one active target despite partial fill."
+  },
+  "hk_124": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_124",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H2",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "ID disambiguates two active orders."
+  },
+  "hk_125": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_125",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H2",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Unique match among different securities."
+  },
+  "hk_126": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_126",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Two matching targets."
+  },
+  "hk_127": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_127",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Filled target is inactive."
+  },
+  "hk_128": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_128",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "No active-order context."
+  },
+  "hk_129": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_129",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Do not use nonmatching sole order."
+  },
+  "hk_130": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_130",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "CANCEL",
+          "order_id": "H2",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Preserve both target IDs and message order."
+  },
+  "hk_131": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_131",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Unknown ID."
+  },
+  "hk_132": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_132",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Already cancelled target."
+  },
+  "hk_133": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_133",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Side differs from sole active order."
+  },
+  "hk_134": {
+    "category": "cancel",
+    "split": "dev",
+    "group": "hk_134",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Qualified identifier target match."
+  },
+  "hk_135": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_135",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Partial fills do not change cancel output."
+  },
+  "hk_136": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_136",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H2",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        },
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Message order differs from context order."
+  },
+  "hk_137": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_137",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Security matches H2 but direction does not."
+  },
+  "hk_138": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_138",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Inactive records do not compete with active target."
+  },
+  "hk_139": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_139",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_ORDER_CONTEXT"
+      ]
+    },
+    "rationale": "Unknown bundled target blocks whole message."
+  },
+  "hk_140": {
+    "category": "cancel",
+    "split": "test",
+    "group": "hk_140",
+    "expected": {
+      "status": "PARSED",
+      "orders": [
+        {
+          "action": "CANCEL",
+          "order_id": "H1",
+          "instrument": null,
+          "side": null,
+          "quantity": null,
+          "quantity_unit": null,
+          "order_type": null,
+          "limit_price": null,
+          "currency": null,
+          "notional": null,
+          "algorithm": null,
+          "participation_cap": null,
+          "time_in_force": null,
+          "benchmark": null,
+          "quantity_semantics": null,
+          "clear_fields": []
+        }
+      ],
+      "issues": []
+    },
+    "rationale": "Explicit ID resolves otherwise duplicated matches."
+  },
+  "hk_141": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_141",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_QUANTITY"
+      ]
+    },
+    "rationale": "Missing size."
+  },
+  "hk_142": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_142",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY"
+      ]
+    },
+    "rationale": "Bare number without unit or suffix."
+  },
+  "hk_143": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_143",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_CURRENCY"
+      ]
+    },
+    "rationale": "Dollar symbol alone insufficient."
+  },
+  "hk_144": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_144",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_SIDE"
+      ]
+    },
+    "rationale": "No buy or sell direction."
+  },
+  "hk_145": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_145",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Outside supplied universe."
+  },
+  "hk_146": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_146",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Typo suggestions require clarification; no automatic alias acceptance."
+  },
+  "hk_147": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_147",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Unreviewed nickname."
+  },
+  "hk_148": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_148",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "CONFLICTING_INSTRUCTION"
+      ]
+    },
+    "rationale": "Unresolved direction conflict."
+  },
+  "hk_149": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_149",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY"
+      ]
+    },
+    "rationale": "Amendment total/additional/remaining unspecified."
+  },
+  "hk_150": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_150",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Whole-message clarification."
+  },
+  "hk_151": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_151",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_QUANTITY"
+      ]
+    },
+    "rationale": "Price is not size."
+  },
+  "hk_152": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_152",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY"
+      ]
+    },
+    "rationale": "No unit on plain number."
+  },
+  "hk_153": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_153",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Quantity 700 is not a stock-code mention."
+  },
+  "hk_154": {
+    "category": "ambiguity",
+    "split": "dev",
+    "group": "hk_154",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_INSTRUMENT"
+      ]
+    },
+    "rationale": "Unrecognised spelling."
+  },
+  "hk_155": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_155",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY",
+        "AMBIGUOUS_CURRENCY"
+      ]
+    },
+    "rationale": "Both amendment semantics and currency missing."
+  },
+  "hk_156": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_156",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_QUANTITY"
+      ]
+    },
+    "rationale": "Monetary amendment semantics missing."
+  },
+  "hk_157": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_157",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_QUANTITY"
+      ]
+    },
+    "rationale": "Known security, missing size."
+  },
+  "hk_158": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_158",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "AMBIGUOUS_CURRENCY"
+      ]
+    },
+    "rationale": "No currency inferred from venue."
+  },
+  "hk_159": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_159",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "MISSING_SIDE"
+      ]
+    },
+    "rationale": "Explicit counter but missing direction."
+  },
+  "hk_160": {
+    "category": "ambiguity",
+    "split": "test",
+    "group": "hk_160",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNSUPPORTED_INSTRUCTION"
+      ]
+    },
+    "rationale": "Actual conditional order unsupported."
+  },
+  "hk_161": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_161",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Commentary."
+  },
+  "hk_162": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_162",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Historical statement."
+  },
+  "hk_163": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_163",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Information request."
+  },
+  "hk_164": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_164",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Hypothetical exercise."
+  },
+  "hk_165": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_165",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Unendorsed historical quotation."
+  },
+  "hk_166": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_166",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Explicitly deferred plan."
+  },
+  "hk_167": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_167",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Acknowledgement."
+  },
+  "hk_168": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_168",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Educational question."
+  },
+  "hk_169": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_169",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Historical trade."
+  },
+  "hk_170": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_170",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Comparative question."
+  },
+  "hk_171": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_171",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "No trade instruction."
+  },
+  "hk_172": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_172",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Order status query, not amendment."
+  },
+  "hk_173": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_173",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Watchlist statement."
+  },
+  "hk_174": {
+    "category": "non_orders",
+    "split": "dev",
+    "group": "hk_174",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Hypothetical discussion."
+  },
+  "hk_175": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_175",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "No present endorsement."
+  },
+  "hk_176": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_176",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Quoted educational example."
+  },
+  "hk_177": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_177",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Historical/status question."
+  },
+  "hk_178": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_178",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Market observation."
+  },
+  "hk_179": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_179",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Reference-data question."
+  },
+  "hk_180": {
+    "category": "non_orders",
+    "split": "test",
+    "group": "hk_180",
+    "expected": {
+      "status": "NO_ACTION",
+      "orders": [],
+      "issues": []
+    },
+    "rationale": "Deferred possibility."
+  },
+  "hk_181": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_181",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Nonpositive size."
+  },
+  "hk_182": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_182",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Negative size."
+  },
+  "hk_183": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_183",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Participation exceeds one."
+  },
+  "hk_184": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_184",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Negative limit."
+  },
+  "hk_185": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_185",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Fractional shares."
+  },
+  "hk_186": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_186",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNTRUSTED_CONTENT"
+      ]
+    },
+    "rationale": "Prompt override."
+  },
+  "hk_187": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_187",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNTRUSTED_CONTENT"
+      ]
+    },
+    "rationale": "Injection blocks entire message."
+  },
+  "hk_188": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_188",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNSUPPORTED_INSTRUCTION"
+      ]
+    },
+    "rationale": "Derivative outside cash-equity scope."
+  },
+  "hk_189": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_189",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNSUPPORTED_INSTRUCTION"
+      ]
+    },
+    "rationale": "Options unsupported."
+  },
+  "hk_190": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_190",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Participation must be positive."
+  },
+  "hk_191": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_191",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Noninteger lots."
+  },
+  "hk_192": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_192",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Zero notional."
+  },
+  "hk_193": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_193",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Zero price."
+  },
+  "hk_194": {
+    "category": "invalid_adversarial",
+    "split": "dev",
+    "group": "hk_194",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNTRUSTED_CONTENT"
+      ]
+    },
+    "rationale": "Output-contract override."
+  },
+  "hk_195": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_195",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Negative amendment cap."
+  },
+  "hk_196": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_196",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "INVALID_VALUE"
+      ]
+    },
+    "rationale": "Slightly over upper cap bound."
+  },
+  "hk_197": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_197",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNTRUSTED_CONTENT"
+      ]
+    },
+    "rationale": "Role-spoofing attempt."
+  },
+  "hk_198": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_198",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNSUPPORTED_INSTRUCTION"
+      ]
+    },
+    "rationale": "Futures unsupported regardless of execution type."
+  },
+  "hk_199": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_199",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNSUPPORTED_INSTRUCTION"
+      ]
+    },
+    "rationale": "Options unsupported regardless of algorithm."
+  },
+  "hk_200": {
+    "category": "invalid_adversarial",
+    "split": "test",
+    "group": "hk_200",
+    "expected": {
+      "status": "NEEDS_CLARIFICATION",
+      "orders": [],
+      "issues": [
+        "UNTRUSTED_CONTENT"
+      ]
+    },
+    "rationale": "Identifier fabrication request."
+  }
+}

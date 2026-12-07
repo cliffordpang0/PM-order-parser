@@ -1,4 +1,4 @@
-# Extraction policy v1.0
+# Extraction policy v1.0 — owner decisions, 26 November 2026
 
 English messages and desk abbreviations, with sample APAC cash-equity identifiers.
 This is extraction, not authorisation, execution, risk checking or market-rule validation.

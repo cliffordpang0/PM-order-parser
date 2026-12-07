@@ -38,7 +38,11 @@ def benchmark_progress():
     if not PROGRESS.exists():
         return None
     data = load_json(PROGRESS)
-    data['active'] = benchmark_running()
+    try:
+        hk_suite = load_json(LOCK).get('kind') in ('hk_security_master', 'hk_wire_v2')
+    except (OSError, ValueError):
+        hk_suite = False
+    data['active'] = benchmark_running() and not hk_suite
     for run in data.get('runs', []):
         name = run.get('name', '')
         if not name or Path(name).name != name:

@@ -3,8 +3,7 @@
 A local research framework for extracting structured equity instructions from
 English portfolio-manager messages using Ollama and Pydantic.
 
-The workflow is: **message + supplied context → local language model → JSON →
-Pydantic validation → separate deterministic evaluation**.
+The workflow is: **PM message → supplied context or HK security lookup → local model → Pydantic validation → reference checks → review**. Offline evaluation uses separate expected answers.
 
 The output is an extracted instruction or clarification request. This prototype
 does not submit orders, connect to brokers, check account permissions, or enforce
@@ -23,7 +22,21 @@ exchange rules. A schema-valid response can still misinterpret the message.
 
 Model weights, saved inference runs, test logs, installation receipts, machine
 configuration and personal project notes are deliberately excluded. There are
-no bundled benchmark-performance claims or saved model responses in this repo.
+no saved model responses in this repo. Methodology documents report local synthetic development results; raw evidence remains local.
+
+## Current prototype
+
+The updated interface includes a custom-message Playground, a read-only Security Master browser, and a separate HK benchmark tab. Revised reference checks handle HKEX mentions and amendment/cancellation targets. The action-specific schema experiment remains separate from the live generation contract. There is no persistent approval queue, OMS integration or order routing.
+
+The HK dataset contains 200 synthetic messages: 140 development and 60 held out. See [Security lookup](SECURITY_LOOKUP.md), [HK benchmark](HK_BENCHMARK.md), and [schema experiment results and limitations](HK_SCHEMA_EXPERIMENT.md).
+
+To build the local reference database, explicitly run:
+
+```sh
+python secmaster.py refresh
+```
+
+This downloads the HKEX source. Source downloads, SQLite files and generated snapshots are excluded. A fresh checkout has no saved results. Historical replay scripts (`hk_wire_experiment.py`, `hk_rescore_v2.py`) require the original local suite under `runs/`; their artifact-dependent tests skip when it is absent. Other software tests use mocks or synthetic databases, without real model inference. Prepare a new HK manifest with `python hk_benchmark.py --prepare` after importing the reference database; the historical database-dependent manifest is excluded.
 
 ## Install
 

@@ -59,6 +59,23 @@ class InterfaceTests(unittest.TestCase):
         self.assertEqual(self.call(headers={'Host':'evil.example'})[0],403)
         self.assertEqual(self.call('/api/parse',self.payload(),{'Origin':'https://evil.example'})[0],403)
 
+    def test_security_master_browser_routes_are_paginated_and_read_only(self):
+        from secmaster import build_database
+        rows = [dict(security_id='0700.HK', ticker='00700', name='TENCENT', currency='HKD', subcategory='Equity Securities (Main Board)'),
+                dict(security_id='8001.HK', ticker='08001', name='SYNTHETIC GEM', currency='HKD', subcategory='Equity Securities (GEM)')]
+        build_database(rows, {'source_label': 'SYNTHETIC TEST DATA'}, self.root/'data/secmaster/hk_equities.sqlite3')
+        status,body=self.call('/api/security-master?q=Tencent&limit=1')
+        self.assertEqual(status,200)
+        data=json.loads(body)
+        self.assertEqual(len(data['records']),1)
+        self.assertGreater(data['total'],data['filtered_total'])
+        status,body=self.call('/api/security-master/record?id=0700.HK')
+        self.assertEqual(status,200)
+        self.assertEqual(json.loads(body)['record']['ticker'],'00700')
+        self.assertTrue(json.loads(body)['aliases'])
+        self.assertEqual(self.call('/api/security-master?offset=-1')[0],400)
+        self.assertEqual(self.call('/api/security-master',{})[0],404)
+
     def test_only_development_examples_are_exposed(self):
         status,body=self.call('/api/examples')
         ids={x['id'] for x in json.loads(body)['cases']}
@@ -66,6 +83,21 @@ class InterfaceTests(unittest.TestCase):
         self.assertEqual(len(ids),70)
         self.assertFalse(ids & set(load_json(ROOT/'data/splits.json')['test']))
         self.assertEqual(self.call('/api/replay?id=case_008')[0],400)
+
+    def test_hk_case_browser_exposes_only_140_development_cases(self):
+        status,body=self.call('/api/hk-cases')
+        self.assertEqual(status,200)
+        cases=json.loads(body)['cases']
+        self.assertEqual(len(cases),140)
+        self.assertEqual(len({c['category'] for c in cases}),10)
+        held=set(load_json(self.root/'data/apac/hk_cash_equities_v1/splits.json')['test'])
+        self.assertFalse(held & {c['id'] for c in cases})
+        self.assertEqual(self.call('/api/hk-case?id=hk_015')[0],400)
+        status,body=self.call('/api/hk-case?id=hk_001')
+        self.assertEqual(status,200)
+        result=json.loads(body)
+        self.assertEqual(result['expected']['orders'][0]['instrument'],'0700.HK')
+        self.assertEqual(result['responses'],[])
 
     def test_prompt_preview_is_exact_and_does_not_read_answers(self):
         real_load = app.load_json
@@ -105,6 +137,42 @@ class InterfaceTests(unittest.TestCase):
         self.assertEqual(status,200)
         self.assertTrue(json.loads(body)['semantic']['exact_match'])
 
+    def test_hk_lookup_preview_and_live_request_use_database_not_supplied_aliases(self):
+        from secmaster import build_database
+        build_database([{'security_id':'0700.HK','ticker':'00700','name':'TENCENT',
+                         'exchange':'XHKG','asset_class':'EQUITY','currency':'HKD'}],
+                       {'source_label':'SYNTHETIC TEST DATA'}, self.root/'data/secmaster/hk_equities.sqlite3')
+        payload = self.payload() | {'security_lookup':'hk'}
+        payload['context']['instrument_aliases'] = {'Tencent':'FAKE'}
+        with patch.object(app,'infer') as infer, patch.object(app,'request_json') as request:
+            status, body = self.call('/api/prepare',payload)
+            infer.assert_not_called()
+            request.assert_not_called()
+        preview = json.loads(body)
+        self.assertEqual(status,200)
+        self.assertEqual(preview['security_lookup']['metadata']['records'],1)
+        self.assertNotIn('FAKE',json.dumps(preview['case']['context']))
+        def fake_infer(model,case,*args):
+            self.assertEqual(case['context'],preview['case']['context'])
+            return {'raw':json.dumps(self.expected)}
+        with patch.object(app,'request_json',return_value={'models':[{'name':'mock-model'}]}), patch.object(app,'infer',side_effect=fake_infer):
+            status, body = self.call('/api/parse',payload)
+        result = json.loads(body)
+        self.assertEqual(status,200)
+        self.assertTrue(result['reference_validation']['valid'])
+        self.assertIsNone(result['semantic'])
+        self.assertTrue(list((self.root/'runs').glob('interactive-*/security-lookup.json')))
+
+    def test_missing_hk_snapshot_does_not_fall_back_to_supplied_context(self):
+        database = self.root/'data/secmaster/hk_equities.sqlite3'
+        if database.exists():
+            database.unlink()  # Only the test's disposable copy.
+        with patch.object(app,'infer') as infer:
+            status, body = self.call('/api/prepare',self.payload() | {'security_lookup':'hk'})
+            self.assertEqual(status,400)
+            self.assertIn('database is missing',json.loads(body)['error'])
+            infer.assert_not_called()
+
     def test_live_route_saves_raw_and_scores_exact_unchanged_example(self):
         prediction={'id':'interactive_mock','raw':json.dumps(self.expected),'latency_ms':123,'response':{'done':True,'done_reason':'stop'}}
         def fake_infer(model,case,url,mode,timeout):
@@ -127,6 +195,39 @@ class InterfaceTests(unittest.TestCase):
             status,body=self.call('/api/parse',payload)
         self.assertEqual(status,200)
         self.assertIsNone(json.loads(body)['semantic'])
+
+    def test_playground_is_unscored_even_if_it_copies_a_development_case(self):
+        payload=self.payload() | {'workspace':'playground'}
+        real_load=app.load_json
+        def guard(path):
+            if Path(path).name=='gold.json':
+                raise AssertionError('Playground must not read benchmark labels')
+            return real_load(path)
+        for mode in ('schema','unconstrained'):
+            payload['mode']=mode
+            def fake_infer(model,case,base,actual_mode,timeout):
+                self.assertEqual(actual_mode,mode)
+                self.assertEqual(case['text'],payload['text'])
+                return {'raw':json.dumps(self.expected)}
+            with patch.object(app,'load_json',side_effect=guard),patch.object(app,'request_json',return_value={'models':[{'name':'mock-model'}]}),patch.object(app,'infer',side_effect=fake_infer):
+                status,body=self.call('/api/parse',payload)
+            result=json.loads(body)
+            self.assertEqual(status,200)
+            self.assertEqual(result['workspace'],'playground')
+            self.assertIsNone(result['semantic'])
+            self.assertIsNone(result['case_id'])
+            self.assertEqual(result['effective_payload'],{'text':payload['text'],'context':payload['context']})
+
+    def test_playground_can_prepare_empty_context_without_model_inference(self):
+        payload={'workspace':'playground','text':'Buy 1k Tencent',
+                 'context':{'instrument_aliases':{},'active_orders':[]},'security_lookup':'supplied'}
+        with patch.object(app,'infer') as infer:
+            status,body=self.call('/api/prepare',payload)
+            infer.assert_not_called()
+        self.assertEqual(status,200)
+        data=json.loads(body)
+        self.assertEqual(data['case']['context'],payload['context'])
+        self.assertIsNone(data['security_lookup'])
 
     def test_concurrent_inference_rejected(self):
         app.INFERENCE_LOCK.acquire()

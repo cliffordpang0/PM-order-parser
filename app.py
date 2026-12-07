@@ -14,6 +14,12 @@ from models import ParsedInstruction
 from parser import ROOT, OPTIONS, decode_json, digest, evaluate, infer, load_json, request_json, system_prompt, write_json
 import hashlib
 from benchmark_jobs import benchmark_running, benchmark_progress
+from secmaster_v2 import lookup as security_lookup, prepare_case, validate_reference
+from hk_wire_experiment import status as wire_status
+from hk_rescore_v2 import RESCORES
+from hk_benchmark import status as hk_benchmark_status
+from hk_workbench import development_examples as hk_examples, case_detail as hk_case_detail
+from security_browser import browse as browse_securities, record as security_record
 
 OLLAMA = 'http://127.0.0.1:11434'
 INFERENCE_LOCK = threading.Lock()
@@ -56,6 +62,8 @@ def validate_input(payload):
             raise ValueError(f'{field} must be a string')
     if payload.get('mode', 'schema') not in ('schema', 'unconstrained'):
         raise ValueError('Unknown output mode')
+    if payload.get('workspace', 'workbench') not in ('workbench', 'playground'):
+        raise ValueError('Unknown workspace')
     return {'id': 'interactive_' + uuid4().hex[:12], 'text': text, 'context': context}
 
 
@@ -160,6 +168,17 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if route.path == '/api/examples':
                 return self.send_json(200, {'cases': development_cases()})
+            if route.path == '/api/security-lookup':
+                text = parse_qs(route.query).get('text', [''])[0]
+                return self.send_json(200, security_lookup(text, ROOT / 'data/secmaster/hk_equities.sqlite3'))
+            if route.path == '/api/security-master':
+                query=parse_qs(route.query)
+                return self.send_json(200,browse_securities(ROOT/'data/secmaster/hk_equities.sqlite3',
+                    query.get('q',[''])[0],query.get('currency',[''])[0],query.get('board',[''])[0],
+                    int(query.get('offset',['0'])[0]),int(query.get('limit',['50'])[0])))
+            if route.path == '/api/security-master/record':
+                sid=parse_qs(route.query).get('id',[''])[0]
+                return self.send_json(200,security_record(ROOT/'data/secmaster/hk_equities.sqlite3',sid))
             if route.path == '/api/prompt':
                 prompt = system_prompt()
                 return self.send_json(200, {
@@ -169,6 +188,24 @@ class Handler(BaseHTTPRequestHandler):
                 })
             if route.path == '/api/benchmarks':
                 return self.send_json(200, {'runs': benchmark_summary(), 'progress': benchmark_progress()})
+            if route.path == '/api/hk-benchmarks':
+                result = hk_benchmark_status()
+                result['wire_experiment'] = wire_status()
+                latest = RESCORES / 'latest.json'
+                if latest.exists():
+                    name = load_json(latest)['directory']
+                    if Path(name).name != name:
+                        raise ValueError('Invalid rescore directory')
+                    saved = load_json(RESCORES / name / 'summary.json')
+                    result['rescored'] = {arm: dict(exact=item['current']['exact_match'],
+                        **item['current']['outcomes']) for arm,item in saved.items()}
+                    result['rescore_version'] = name
+                return self.send_json(200, result)
+            if route.path == '/api/hk-cases':
+                return self.send_json(200, {'cases':hk_examples(ROOT)})
+            if route.path == '/api/hk-case':
+                cid=parse_qs(route.query).get('id',[''])[0]
+                return self.send_json(200,hk_case_detail(ROOT,cid))
             if route.path == '/api/replay':
                 cid = parse_qs(route.query).get('id', [''])[0]
                 return self.send_json(200, saved_result(cid))
@@ -182,6 +219,8 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send_json(200, {'service': 'pm-order-parser', 'online': False, 'models': [], 'busy': False})
             files = {'/': ('index.html', 'text/html; charset=utf-8'),
                      '/app.js': ('app.js', 'application/javascript; charset=utf-8'),
+                     '/playground.js': ('playground.js', 'application/javascript; charset=utf-8'),
+                     '/security-master.js': ('security-master.js', 'application/javascript; charset=utf-8'),
                      '/style.css': ('style.css', 'text/css; charset=utf-8')}
             if route.path in files:
                 name, kind = files[route.path]
@@ -193,11 +232,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.local_request():
             return self.send_json(403, {'error': 'Local origin required'})
-        if self.path != '/api/parse':
+        if self.path not in ('/api/parse', '/api/prepare'):
             return self.send_json(404, {'error': 'Not found'})
         if self.headers.get('Content-Type', '').split(';')[0] != 'application/json':
             return self.send_json(415, {'error': 'Use application/json'})
-        if benchmark_running():
+        if self.path == '/api/parse' and benchmark_running():
             return self.send_json(409, {'error': 'Development benchmarks are using the model. Saved responses remain available; try live extraction when the suite finishes.'})
         try:
             size = int(self.headers.get('Content-Length', '0'))
@@ -205,6 +244,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_json(413, {'error': 'Request must be at most 64 KB'})
             payload = decode_json(self.rfile.read(size))
             case = validate_input(payload)
+            lookup_result = None
+            if payload.get('security_lookup') not in (None, 'supplied', 'hk'):
+                raise ValueError('Unknown security lookup mode')
+            if payload.get('security_lookup') == 'hk':
+                case, lookup_result = prepare_case(case, ROOT / 'data/secmaster/hk_equities.sqlite3')
+            if self.path == '/api/prepare':
+                return self.send_json(200, {'case': case, 'security_lookup': lookup_result})
             model = payload.get('model')
             installed = request_json(OLLAMA, '/api/tags', timeout=3).get('models', [])
             if model not in {m['name'] for m in installed}:
@@ -217,11 +263,14 @@ class Handler(BaseHTTPRequestHandler):
             out = ROOT / 'runs' / ('interactive-' + datetime.now().strftime('%Y%m%d-%H%M%S-') + uuid4().hex[:6])
             out.mkdir(parents=True)
             write_json(out / 'input.json', case)
+            if lookup_result is not None:
+                write_json(out / 'security-lookup.json', lookup_result)
             write_json(out / 'config.json', {'model': model, 'mode': payload.get('mode', 'schema'),
                        'installed_model': next(m for m in installed if m['name'] == model),
                        'options': OPTIONS, 'think': False,
                        'prompt_sha256': hashlib.sha256(system_prompt().encode()).hexdigest(),
                        'source': 'interactive', 'timestamp': datetime.now(timezone.utc).isoformat(),
+                       'workspace': payload.get('workspace', 'workbench'),
                        'hashes': {p: digest(ROOT / p) for p in ('POLICY.md', 'models.py', 'parser.py')}})
             started = time.perf_counter()
             try:
@@ -231,8 +280,18 @@ class Handler(BaseHTTPRequestHandler):
                               'latency_ms': (time.perf_counter() - started) * 1000,
                               'timestamp': datetime.now(timezone.utc).isoformat()}
             write_json(out / 'responses.json', [prediction])
-            reference = matched_case(case, payload.get('example_id'))
+            reference = None if lookup_result is not None or payload.get('workspace') == 'playground' else matched_case(case, payload.get('example_id'))
             result = format_result(case, prediction, 'live', model, reference, out.name)
+            result['workspace'] = payload.get('workspace', 'workbench')
+            result['effective_payload'] = {'text': case['text'], 'context': case['context']}
+            if lookup_result is not None:
+                result['security_lookup'] = lookup_result
+                result['effective_payload'] = {'text': case['text'], 'context': case['context']}
+                if result['schema_valid']:
+                    check = validate_reference(result['instruction'], lookup_result, case['context'],
+                                               ROOT / 'data/secmaster/hk_equities.sqlite3')
+                    result['reference_validation'] = check
+                    result['validation_errors'].extend(check['errors'])
             write_json(out / 'result.json', result)
             return self.send_json(200, result)
         except (OSError, ValueError, KeyError, TypeError) as exc:

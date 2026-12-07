@@ -1,10 +1,10 @@
 {
-  "frozen_at": "2026-11-29T14:32:30.408419+00:00",
+  "frozen_at": "2026-12-07T11:01:21.637562+00:00",
   "hashes": {
-    "POLICY.md": "41e8f1ec9747c7f0c165e0b1e90f350df292db70934d73f74f25702957c2400a",
-    "schema.json": "37f734fb2c54b0fca367e199cd99f98cb8bb19b4e9d366b636ceeca6eba9c23c",
-    "data/inputs.json": "8bb8e79bd80cbfff585482e94f50f01ac336e324c6196b6a247ac230850afd05",
-    "data/gold.json": "4baa241e3bc2d593c9bf94a21d911c5f0fe8970f90427631312b266439b2cd89",
-    "data/splits.json": "34436265870033e4d5aa999ca2e95a988236baaf68558afe952cf3e39bd31076"
+    "POLICY.md": "35c63ead0a4d719be5190e1d5fb3cd7a926e80554462b0bed87e40515f43118d",
+    "schema.json": "9024b83a303bf84c59d36c6539d7b5cdb22a4cc839900154619d904b86c67713",
+    "data/inputs.json": "fe3f518d95f527ce296850c3e99b7aa711be14b697ac829d9b34a364cf0fbb2f",
+    "data/gold.json": "5fbefa94f0582170a3e81d09a543bb7c621dba37b5da28cf3de505e784183e73",
+    "data/splits.json": "9ce3dfa04678fd559a28ae0c85077494a1fce0ef55840ed283fbcf37effc7382"
   }
 }
